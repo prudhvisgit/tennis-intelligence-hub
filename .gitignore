@@ -1,0 +1,16 @@
+# --- SENSITIVE DATA (DO NOT SHARE) ---
+config.py
+.streamlit/secrets.toml
+.env
+
+# --- PYTHON CLUTTER ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# --- OS SPECIFIC ---
+.DS_Store
+Thumbs.db
